@@ -12,46 +12,46 @@
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--papel);color:var(--tinta);
     font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
-    font-size:17px;line-height:1.6}
+    font-size:calc(17px*var(--fs,1));line-height:1.6}
   .wrap{display:grid;grid-template-columns:260px minmax(0,1fr);max-width:1240px;margin:0 auto}
-  nav.toc{position:sticky;top:0;height:100vh;overflow:auto;padding:28px 18px 40px 22px;border-right:1px solid var(--linha);font-size:14px;line-height:1.4}
-  nav.toc h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--suave);margin:0 0 10px}
+  nav.toc{position:sticky;top:0;height:100vh;overflow:auto;padding:28px 18px 40px 22px;border-right:1px solid var(--linha);font-size:calc(14px*var(--fs,1));line-height:1.4}
+  nav.toc h2{font-size:calc(13px*var(--fs,1));letter-spacing:.12em;text-transform:uppercase;color:var(--suave);margin:0 0 10px}
   nav.toc a{display:block;color:var(--tinta);text-decoration:none;padding:4px 0}
   nav.toc a:hover{color:var(--acento)}
-  nav.toc .sub{color:var(--suave);font-size:13px;padding-left:10px}
+  nav.toc .sub{color:var(--suave);font-size:calc(13px*var(--fs,1));padding-left:10px}
   main{padding:40px 56px 80px;max-width:900px}
   header.capa{border-bottom:2px solid var(--tinta);padding-bottom:24px;margin-bottom:28px}
-  .sobretitulo{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
-  h1{font-size:40px;line-height:1.1;margin:8px 0 4px;font-weight:600}
-  .original{font-style:italic;color:var(--suave);font-size:19px}
-  h2{font-size:26px;margin:52px 0 6px;color:var(--acento);font-weight:600}
-  h3{font-size:19px;margin:26px 0 8px;font-weight:600;letter-spacing:.01em}
-  h4{margin:0 0 2px;font-size:17px}
+  .sobretitulo{font-size:calc(13px*var(--fs,1));letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+  h1{font-size:calc(40px*var(--fs,1));line-height:1.1;margin:8px 0 4px;font-weight:600}
+  .original{font-style:italic;color:var(--suave);font-size:calc(19px*var(--fs,1))}
+  h2{font-size:calc(26px*var(--fs,1));margin:52px 0 6px;color:var(--acento);font-weight:600}
+  h3{font-size:calc(19px*var(--fs,1));margin:26px 0 8px;font-weight:600;letter-spacing:.01em}
+  h4{margin:0 0 2px;font-size:calc(17px*var(--fs,1))}
   p{margin:0 0 12px}
   .epigrafe{border-left:3px solid var(--acento);padding:6px 0 6px 18px;margin:18px 0;color:#3c352e;font-style:italic}
-  .epigrafe .fonte{display:block;font-style:normal;font-size:14px;color:var(--suave);margin-top:6px}
+  .epigrafe .fonte{display:block;font-style:normal;font-size:calc(14px*var(--fs,1));color:var(--suave);margin-top:6px}
   .caixa{background:var(--card);border:1px solid var(--linha);border-radius:6px;padding:18px 22px;margin:18px 0}
   .caixa.narrador{border-left:5px solid var(--acento2)}
   .cap{border-top:1px solid var(--linha);padding-top:8px}
-  .cap .num{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
-  .sinopse{font-size:17px}
+  .cap .num{font-size:calc(13px*var(--fs,1));letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
+  .sinopse{font-size:calc(17px*var(--fs,1))}
   .pessoas{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px;margin:10px 0 6px}
-  .pessoa{background:var(--card);border:1px solid var(--linha);border-radius:6px;padding:14px 16px;font-size:15.5px;line-height:1.5}
-  .pessoa .datas{font-weight:400;color:var(--suave);font-size:14px}
-  .pessoa .meta{color:var(--suave);font-size:13.5px;margin-bottom:8px}
+  .pessoa{background:var(--card);border:1px solid var(--linha);border-radius:6px;padding:14px 16px;font-size:calc(15.5px*var(--fs,1));line-height:1.5}
+  .pessoa .datas{font-weight:400;color:var(--suave);font-size:calc(14px*var(--fs,1))}
+  .pessoa .meta{color:var(--suave);font-size:calc(13.5px*var(--fs,1));margin-bottom:8px}
   .pessoa p{margin:0 0 7px}
   .pessoa.breve{background:transparent}
-  .tag{display:inline-block;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;border-radius:3px;padding:1px 6px;margin-right:4px;vertical-align:1px;color:#fff}
+  .tag{display:inline-block;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:calc(11.5px*var(--fs,1));font-weight:600;letter-spacing:.04em;text-transform:uppercase;border-radius:3px;padding:1px 6px;margin-right:4px;vertical-align:1px;color:#fff}
   .tag.fato{background:var(--fato)} .tag.ficcao{background:var(--ficcao)} .tag.misto{background:var(--misto)}
   ul.notas{padding-left:20px;margin:6px 0 0}
   ul.notas li{margin-bottom:9px}
   ul.notas b{color:var(--acento2)}
-  table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+  table{border-collapse:collapse;width:100%;font-size:calc(15px*var(--fs,1));margin:12px 0}
   th,td{border-bottom:1px solid var(--linha);padding:8px 8px;text-align:left;vertical-align:top}
-  th{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--suave)}
-  .legenda{font-size:14px;color:var(--suave)}
-  .rodape{margin-top:60px;border-top:1px solid var(--linha);padding-top:14px;font-size:14px;color:var(--suave)}
-  @media (max-width:860px){.wrap{display:block} nav.toc{position:static;height:auto;border-right:0;border-bottom:1px solid var(--linha)} main{padding:24px 20px 60px} h1{font-size:30px}}
+  th{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:calc(12px*var(--fs,1));letter-spacing:.06em;text-transform:uppercase;color:var(--suave)}
+  .legenda{font-size:calc(14px*var(--fs,1));color:var(--suave)}
+  .rodape{margin-top:60px;border-top:1px solid var(--linha);padding-top:14px;font-size:calc(14px*var(--fs,1));color:var(--suave)}
+  @media (max-width:860px){.wrap{display:block} nav.toc{position:static;height:auto;border-right:0;border-bottom:1px solid var(--linha)} main{padding:24px 20px 60px} h1{font-size:calc(30px*var(--fs,1))}}
   @media print{nav.toc{display:none}.wrap{display:block} main{max-width:none;padding:0} h2{page-break-before:always}}
 
 html{scroll-behavior:smooth}
@@ -62,18 +62,18 @@ main a{color:var(--acento)}
 .toc summary::-webkit-details-marker{display:none}
 .toc summary::before{content:"▸";display:inline-block;width:1em;color:var(--suave);transition:transform .15s}
 .toc details[open]>summary::before{transform:rotate(90deg)}
-.toc a.sub{padding-left:1rem;font-size:.86rem}
+.toc a.sub{padding-left:1rem;font-size:calc(.86rem*var(--fs,1))}
 .parte{margin:3.5rem 0 1rem;padding-top:1.5rem;border-top:3px double var(--linha)}
 .parte h1{margin:.2rem 0}
-.chips{margin-top:1rem;font-size:.88rem;line-height:1.9}
+.chips{margin-top:1rem;font-size:calc(.88rem*var(--fs,1));line-height:1.9}
 .chips span{color:var(--suave);font-variant:small-caps;letter-spacing:.04em}
 .chips a{display:inline-block;border:1px solid var(--linha);border-radius:999px;padding:0 .6rem;margin:0 .15rem;text-decoration:none}
-dl.glossario dt{font-weight:700;margin-top:1.1rem;font-size:1.05rem}
+dl.glossario dt{font-weight:700;margin-top:1.1rem;font-size:calc(1.05rem*var(--fs,1))}
 dl.glossario dd{margin:.2rem 0 0 0}
-.onde{font-size:.85rem;color:var(--suave);margin-top:.3rem}
-ul.indice{columns:2;column-gap:2rem;list-style:none;padding:0;font-size:.92rem}
+.onde{font-size:calc(.85rem*var(--fs,1));color:var(--suave);margin-top:.3rem}
+ul.indice{columns:2;column-gap:2rem;list-style:none;padding:0;font-size:calc(.92rem*var(--fs,1))}
 ul.indice li{break-inside:avoid;margin:.1rem 0}
-.lab{color:var(--suave);font-size:.78rem}
+.lab{color:var(--suave);font-size:calc(.78rem*var(--fs,1))}
 .letras a{margin-right:.35rem;font-weight:600}
 @media (max-width:700px){ul.indice{columns:1}}
 :root{--alvo:rgba(160,120,40,.12)}
@@ -82,14 +82,22 @@ html[data-tema="claro"]{--papel:#ffffff;--tinta:#1d1d1f;--suave:#5f6368;--linha:
 html[data-tema="escuro"]{--papel:#17181a;--tinta:#e4e0d8;--suave:#a39d93;--linha:#34363a;--acento:#e0957f;--acento2:#8db4dc;--card:#1f2124;--fato:#3f8a4c;--ficcao:#b54141;--misto:#a87a22;--alvo:rgba(224,149,127,.16)}
 html[data-tema="escuro"] img{filter:brightness(.9)}
 body{background:var(--papel);color:var(--tinta);transition:background .2s,color .2s}
+
+
+:target{scroll-margin-top:1rem}
+li:target,dt:target{background:var(--alvo)}
 .temas{position:fixed;top:12px;right:12px;z-index:50;display:flex;gap:2px;padding:3px;border:1px solid var(--linha);border-radius:999px;background:var(--card);box-shadow:0 2px 8px rgba(0,0,0,.12);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .temas button{border:0;background:transparent;color:var(--suave);font:inherit;font-size:12.5px;padding:5px 11px;border-radius:999px;cursor:pointer}
 .temas button[aria-pressed="true"]{background:var(--acento);color:var(--papel)}
 .temas button:focus-visible{outline:2px solid var(--acento2);outline-offset:1px}
-@media print{.temas{display:none}}
 
-:target{scroll-margin-top:1rem}
-li:target,dt:target{background:var(--alvo)}
+.fonte{position:fixed;top:12px;left:12px;z-index:50;display:flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--linha);border-radius:999px;background:var(--card);box-shadow:0 2px 8px rgba(0,0,0,.12);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.fonte button{border:0;background:transparent;color:var(--tinta);font:inherit;font-size:13px;font-weight:600;min-width:34px;padding:5px 9px;border-radius:999px;cursor:pointer}
+.fonte button:hover:not(:disabled){background:var(--linha)}
+.fonte button:disabled{opacity:.35;cursor:default}
+.fonte output{font-size:11.5px;color:var(--suave);min-width:36px;text-align:center}
+nav.toc{padding-top:64px}
+@media print{.temas,.fonte{display:none}}
 </style><script>
 (function(){
   var KEY='fingerpost-tema', root=document.documentElement;
@@ -101,14 +109,26 @@ li:target,dt:target{background:var(--alvo)}
   }
   var inicial=guardado()||(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'sepia');
   root.setAttribute('data-tema',inicial);
+  try{var fs0=parseFloat(localStorage.getItem('fingerpost-fonte')); if(fs0)root.style.setProperty('--fs',fs0);}catch(e){}
   document.addEventListener('DOMContentLoaded',function(){
     aplica(inicial,false);
+    var ESC=[0.8,0.9,1,1.1,1.2,1.35,1.5], FK='fingerpost-fonte';
+    var fi=ESC.indexOf(1); try{var g=parseFloat(localStorage.getItem(FK)); if(ESC.indexOf(g)>=0)fi=ESC.indexOf(g);}catch(e){}
+    function fonte(salva){
+      root.style.setProperty('--fs',ESC[fi]);
+      var o=document.querySelector('.fonte output'); if(o)o.textContent=Math.round(ESC[fi]*100)+'%';
+      var bs=document.querySelectorAll('.fonte button'); bs[0].disabled=fi===0; bs[1].disabled=fi===ESC.length-1;
+      if(salva){try{localStorage.setItem(FK,ESC[fi])}catch(e){}}
+    }
+    fonte(false);
+    document.querySelectorAll('.fonte button').forEach(function(b){b.addEventListener('click',function(){fi=Math.max(0,Math.min(ESC.length-1,fi+parseInt(b.dataset.passo,10)));fonte(true);})});
     function abre(){var h=location.hash.slice(1); if(!h)return; var a=document.querySelector('.toc a[href="#'+h+'"]'); if(a){var d=a.closest('details'); if(d)d.open=true;}}
     abre(); window.addEventListener('hashchange',abre);
     document.querySelectorAll('.temas button').forEach(function(b){b.addEventListener('click',function(){aplica(b.dataset.tema,true)})});
   });
 })();
 </script></head><body>
+<div class="fonte" role="group" aria-label="Tamanho da letra"><button type="button" data-passo="-1" aria-label="Diminuir a letra">A−</button><output aria-live="polite">100%</output><button type="button" data-passo="1" aria-label="Aumentar a letra">A+</button></div>
 <div class="temas" role="group" aria-label="Tema de cores"><button type="button" data-tema="claro">Claro</button><button type="button" data-tema="sepia">Sépia</button><button type="button" data-tema="escuro">Escuro</button></div>
 <div class="wrap">
 <nav class="toc"><h2>Sumário</h2><a href="#inicio">Apresentação</a><a href="#introducao">Introdução histórica</a><details><summary>Parte 1: Uma questão de anterioridade</summary><a class="sub" href="#parte1">Apresentação da parte</a><a class="sub" href="#chapter_001">1. Chegada a Londres e a Oxford</a><a class="sub" href="#chapter_002">2. Sarah Blundy e a perna da mãe</a><a class="sub" href="#chapter_003">3. Lower e Boyle</a><a class="sub" href="#chapter_004">4. A pomba na bomba de vácuo</a><a class="sub" href="#chapter_005">5. O preso no castelo</a><a class="sub" href="#chapter_006">6. A ideia da transfusão</a><a class="sub" href="#chapter_007">7. O olho de Grove</a><a class="sub" href="#chapter_008">8. O jantar no New College</a><a class="sub" href="#chapter_009">9. A fuga e o cadáver</a><a class="sub" href="#chapter_010">10. Sarah pede perdão</a><a class="sub" href="#chapter_011">11. A primeira transfusão</a><a class="sub" href="#chapter_012">12. Wood, Locke e a autópsia</a><a class="sub" href="#chapter_013">13. Anne melhora</a><a class="sub" href="#chapter_014">14. Arsênico e teatro</a><a class="sub" href="#chapter_015">15. Thurloe e Prestcott</a><a class="sub" href="#chapter_016">16. Traições</a><a class="sub" href="#chapter_017">17. O julgamento</a><a class="sub" href="#chapter_018">18. Duas mortes e a partida</a><a class="sub" href="#quadro1">Fato × ficção</a></details><details><summary>Parte 2: O grande pacto (ou A grande confiança)</summary><a class="sub" href="#parte2">Apresentação da parte</a><a class="sub" href="#chapter_019">1. O velho Prestcott escreve</a><a class="sub" href="#chapter_020">2. O pai e a infância</a><a class="sub" href="#chapter_021">3. Thomas Ken</a><a class="sub" href="#chapter_022">4. A bacia d’água e Mordaunt</a><a class="sub" href="#chapter_023">5. Tunbridge Wells</a><a class="sub" href="#chapter_024">6. Wood, Wallis e os quakers</a><a class="sub" href="#chapter_025">7. Wallis e Sarah</a><a class="sub" href="#chapter_026">8. A violência no prado</a><a class="sub" href="#chapter_027">9. Sonhos e o cofre do tio</a><a class="sub" href="#chapter_028">10. Greatorex e Grove</a><a class="sub" href="#chapter_029">11. Morland, Kitty e Collop</a><a class="sub" href="#chapter_030">12. Compton Wynyates</a><a class="sub" href="#chapter_031">13. A aparição na estrada</a><a class="sub" href="#chapter_032">14. A fuga e o anel de Grove</a><a class="sub" href="#chapter_033">15. O julgamento de Thurloe</a><a class="sub" href="#quadro2">Fato × ficção</a></details><details><summary>Parte 3: O caráter da submissão</summary><a class="sub" href="#parte3">Apresentação da parte</a><a class="sub" href="#chapter_034">1. Bennet, as cartas cifradas e o levante de Venner</a><a class="sub" href="#chapter_035">2. Matthew, o mercador veneziano e um crime "acidental"</a><a class="sub" href="#chapter_036">3. A carta sem endereço e os quatro livros</a><a class="sub" href="#chapter_037">4. O Lívio de Sir James Prestcott</a><a class="sub" href="#chapter_038">5. Calendários, facções da corte e a prioridade científica</a><a class="sub" href="#chapter_039">6. A hipótese de Wallis, Boyle e o embaixador espanhol</a><a class="sub" href="#chapter_040">7. A morte de Matthew</a><a class="sub" href="#chapter_041">8. Os Blundy, Boyle, Lower e o convite de Grove</a><a class="sub" href="#chapter_042">9. O jantar no New College, o interrogatório de Prestcott e a fuga</a><a class="sub" href="#chapter_043">10. O interrogatório de Sarah e a visita de Thurloe</a><a class="sub" href="#chapter_044">11. O pacto, o enforcamento e o grande segredo do reino</a><a class="sub" href="#chapter_045">12. Diante de Clarendon: a armadilha para Bristol</a><a class="sub" href="#chapter_046">13. O perfume em Whitehall</a><a class="sub" href="#chapter_047">14. Epílogo: vingança sem consolo</a><a class="sub" href="#quadro3">Fato × ficção</a></details><details><summary>Parte 4: Uma instância da cruz (ou do poste indicador)</summary><a class="sub" href="#parte4">Apresentação da parte</a><a class="sub" href="#chapter_048">1. O historiador, as três versões e as Blundy</a><a class="sub" href="#chapter_049">2. A criada, a Restauração e Paradise Fields</a><a class="sub" href="#chapter_050">3. O pacote de Ned Blundy e o veneno do ciúme</a><a class="sub" href="#chapter_051">4. O padre que recua</a><a class="sub" href="#chapter_052">5. O pó na garrafa: a testemunha baconiana</a><a class="sub" href="#chapter_053">6. A profetisa de Abingdon</a><a class="sub" href="#chapter_054">7. Culpa, covardia e a prioridade da transfusão</a><a class="sub" href="#chapter_055">8. Heresias antigas e o baú de Cola</a><a class="sub" href="#chapter_056">9. Os papéis de Ned Blundy</a><a class="sub" href="#chapter_057">10. A anunciação de Anne e a confissão que ninguém quer ouvir</a><a class="sub" href="#chapter_058">11. Julgamento, enforcamento e ressurreição</a><a class="sub" href="#chapter_059_split_000">12. "Boa noite, padre": o segredo do rei</a><a class="sub" href="#quadro4">Fato × ficção</a></details><details><summary>Lugares e contextos</summary><a class="sub" href="#lugares">Introdução ao glossário</a><a class="sub" href="#cat-cid">Cidades e regiões</a><a class="sub" href="#cat-ox">Oxford: ruas, colégios e lugares</a><a class="sub" href="#cat-lon">Londres: lugares</a><a class="sub" href="#cat-ctx">Contextos históricos</a><a class="sub" href="#cat-aut">Autores e autoridades citados</a></details><a href="#indice">Índice de termos</a></nav>
