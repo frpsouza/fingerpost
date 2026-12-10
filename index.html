@@ -56,7 +56,7 @@
 
 html{scroll-behavior:smooth}
 .toc{max-height:100vh;overflow-y:auto}
-main a{color:#7a2e1e}
+main a{color:var(--acento)}
 .toc details{margin:.2rem 0}
 .toc summary{cursor:pointer;list-style:none}
 .toc summary::-webkit-details-marker{display:none}
@@ -75,9 +75,39 @@ ul.indice li{break-inside:avoid;margin:.1rem 0}
 .lab{color:var(--suave);font-size:.78rem}
 .letras a{margin-right:.35rem;font-weight:600}
 @media (max-width:700px){ul.indice{columns:1}}
+:root{--alvo:rgba(160,120,40,.12)}
+.epigrafe{color:var(--tinta)!important;opacity:.88}
+html[data-tema="claro"]{--papel:#ffffff;--tinta:#1d1d1f;--suave:#5f6368;--linha:#e3e3e3;--acento:#8a2b1c;--acento2:#2b5a8a;--card:#fafafa;--alvo:rgba(43,90,138,.10)}
+html[data-tema="escuro"]{--papel:#17181a;--tinta:#e4e0d8;--suave:#a39d93;--linha:#34363a;--acento:#e0957f;--acento2:#8db4dc;--card:#1f2124;--fato:#3f8a4c;--ficcao:#b54141;--misto:#a87a22;--alvo:rgba(224,149,127,.16)}
+html[data-tema="escuro"] img{filter:brightness(.9)}
+body{background:var(--papel);color:var(--tinta);transition:background .2s,color .2s}
+.temas{position:fixed;top:12px;right:12px;z-index:50;display:flex;gap:2px;padding:3px;border:1px solid var(--linha);border-radius:999px;background:var(--card);box-shadow:0 2px 8px rgba(0,0,0,.12);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.temas button{border:0;background:transparent;color:var(--suave);font:inherit;font-size:12.5px;padding:5px 11px;border-radius:999px;cursor:pointer}
+.temas button[aria-pressed="true"]{background:var(--acento);color:var(--papel)}
+.temas button:focus-visible{outline:2px solid var(--acento2);outline-offset:1px}
+@media print{.temas{display:none}}
+
 :target{scroll-margin-top:1rem}
-li:target,dt:target{background:rgba(160,120,40,.12)}
-</style></head><body><div class="wrap">
+li:target,dt:target{background:var(--alvo)}
+</style><script>
+(function(){
+  var KEY='fingerpost-tema', root=document.documentElement;
+  function guardado(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+  function aplica(t,salva){
+    root.setAttribute('data-tema',t);
+    document.querySelectorAll('.temas button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.tema===t?'true':'false')});
+    if(salva){try{localStorage.setItem(KEY,t)}catch(e){}}
+  }
+  var inicial=guardado()||(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'sepia');
+  root.setAttribute('data-tema',inicial);
+  document.addEventListener('DOMContentLoaded',function(){
+    aplica(inicial,false);
+    document.querySelectorAll('.temas button').forEach(function(b){b.addEventListener('click',function(){aplica(b.dataset.tema,true)})});
+  });
+})();
+</script></head><body>
+<div class="temas" role="group" aria-label="Tema de cores"><button type="button" data-tema="claro">Claro</button><button type="button" data-tema="sepia">Sépia</button><button type="button" data-tema="escuro">Escuro</button></div>
+<div class="wrap">
 <nav class="toc"><h2>Sumário</h2><a href="#inicio">Apresentação</a><a href="#introducao">Introdução histórica</a><details open><summary><a href="#parte1">Parte 1: Uma questão de anterioridade</a></summary><a class="sub" href="#chapter_001">1. Chegada a Londres e a Oxford</a><a class="sub" href="#chapter_002">2. Sarah Blundy e a perna da mãe</a><a class="sub" href="#chapter_003">3. Lower e Boyle</a><a class="sub" href="#chapter_004">4. A pomba na bomba de vácuo</a><a class="sub" href="#chapter_005">5. O preso no castelo</a><a class="sub" href="#chapter_006">6. A ideia da transfusão</a><a class="sub" href="#chapter_007">7. O olho de Grove</a><a class="sub" href="#chapter_008">8. O jantar no New College</a><a class="sub" href="#chapter_009">9. A fuga e o cadáver</a><a class="sub" href="#chapter_010">10. Sarah pede perdão</a><a class="sub" href="#chapter_011">11. A primeira transfusão</a><a class="sub" href="#chapter_012">12. Wood, Locke e a autópsia</a><a class="sub" href="#chapter_013">13. Anne melhora</a><a class="sub" href="#chapter_014">14. Arsênico e teatro</a><a class="sub" href="#chapter_015">15. Thurloe e Prestcott</a><a class="sub" href="#chapter_016">16. Traições</a><a class="sub" href="#chapter_017">17. O julgamento</a><a class="sub" href="#chapter_018">18. Duas mortes e a partida</a><a class="sub" href="#quadro1">Fato × ficção</a></details><details><summary><a href="#parte2">Parte 2: O grande pacto (ou A grande confiança)</a></summary><a class="sub" href="#chapter_019">1. O velho Prestcott escreve</a><a class="sub" href="#chapter_020">2. O pai e a infância</a><a class="sub" href="#chapter_021">3. Thomas Ken</a><a class="sub" href="#chapter_022">4. A bacia d’água e Mordaunt</a><a class="sub" href="#chapter_023">5. Tunbridge Wells</a><a class="sub" href="#chapter_024">6. Wood, Wallis e os quakers</a><a class="sub" href="#chapter_025">7. Wallis e Sarah</a><a class="sub" href="#chapter_026">8. A violência no prado</a><a class="sub" href="#chapter_027">9. Sonhos e o cofre do tio</a><a class="sub" href="#chapter_028">10. Greatorex e Grove</a><a class="sub" href="#chapter_029">11. Morland, Kitty e Collop</a><a class="sub" href="#chapter_030">12. Compton Wynyates</a><a class="sub" href="#chapter_031">13. A aparição na estrada</a><a class="sub" href="#chapter_032">14. A fuga e o anel de Grove</a><a class="sub" href="#chapter_033">15. O julgamento de Thurloe</a><a class="sub" href="#quadro2">Fato × ficção</a></details><details><summary><a href="#parte3">Parte 3: O caráter da submissão</a></summary><a class="sub" href="#chapter_034">1. Bennet, as cartas cifradas e o levante de Venner</a><a class="sub" href="#chapter_035">2. Matthew, o mercador veneziano e um crime "acidental"</a><a class="sub" href="#chapter_036">3. A carta sem endereço e os quatro livros</a><a class="sub" href="#chapter_037">4. O Lívio de Sir James Prestcott</a><a class="sub" href="#chapter_038">5. Calendários, facções da corte e a prioridade científica</a><a class="sub" href="#chapter_039">6. A hipótese de Wallis, Boyle e o embaixador espanhol</a><a class="sub" href="#chapter_040">7. A morte de Matthew</a><a class="sub" href="#chapter_041">8. Os Blundy, Boyle, Lower e o convite de Grove</a><a class="sub" href="#chapter_042">9. O jantar no New College, o interrogatório de Prestcott e a fuga</a><a class="sub" href="#chapter_043">10. O interrogatório de Sarah e a visita de Thurloe</a><a class="sub" href="#chapter_044">11. O pacto, o enforcamento e o grande segredo do reino</a><a class="sub" href="#chapter_045">12. Diante de Clarendon: a armadilha para Bristol</a><a class="sub" href="#chapter_046">13. O perfume em Whitehall</a><a class="sub" href="#chapter_047">14. Epílogo: vingança sem consolo</a><a class="sub" href="#quadro3">Fato × ficção</a></details><details><summary><a href="#parte4">Parte 4: Uma instância da cruz (ou do poste indicador)</a></summary><a class="sub" href="#chapter_048">1. O historiador, as três versões e as Blundy</a><a class="sub" href="#chapter_049">2. A criada, a Restauração e Paradise Fields</a><a class="sub" href="#chapter_050">3. O pacote de Ned Blundy e o veneno do ciúme</a><a class="sub" href="#chapter_051">4. O padre que recua</a><a class="sub" href="#chapter_052">5. O pó na garrafa: a testemunha baconiana</a><a class="sub" href="#chapter_053">6. A profetisa de Abingdon</a><a class="sub" href="#chapter_054">7. Culpa, covardia e a prioridade da transfusão</a><a class="sub" href="#chapter_055">8. Heresias antigas e o baú de Cola</a><a class="sub" href="#chapter_056">9. Os papéis de Ned Blundy</a><a class="sub" href="#chapter_057">10. A anunciação de Anne e a confissão que ninguém quer ouvir</a><a class="sub" href="#chapter_058">11. Julgamento, enforcamento e ressurreição</a><a class="sub" href="#chapter_059_split_000">12. "Boa noite, padre": o segredo do rei</a><a class="sub" href="#quadro4">Fato × ficção</a></details><details><summary><a href="#lugares">Lugares e contextos</a></summary><a class="sub" href="#cat-cid">Cidades e regiões</a><a class="sub" href="#cat-ox">Oxford: ruas, colégios e lugares</a><a class="sub" href="#cat-lon">Londres: lugares</a><a class="sub" href="#cat-ctx">Contextos históricos</a><a class="sub" href="#cat-aut">Autores e autoridades citados</a></details><a href="#indice">Índice de termos</a></nav>
 <main>
 <header class="capa" id="inicio"><div class="sobretitulo">Iain Pears · <i>An Instance of the Fingerpost</i> (1997) · no Brasil, <i>O Círculo da Cruz</i> (Record, 1999)</div>
